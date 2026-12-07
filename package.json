@@ -4,6 +4,7 @@
     "description": "",
     "scripts": {
         "day": "tsx scripts/run.ts",
+        "gen": "tsx scripts/generate.ts",
         "test": "vitest run",
         "type-check": "tsc --noEmit",
         "check": "biome check",

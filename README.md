@@ -24,9 +24,13 @@ An example is provided in the repo as `day00`.
 For each day, utilize the structure described above. For day 0, we would use the
 following commands:
 
+**Note that day numbers should be zero-padded.**
+
+- Generate the new day with `pnpm gen 00`
 - Type check the whole project with `pnpm type-check`
 - Format/lint the whole project with `pnpm check:fix`
 - Run tests with `pnpm test day00`
 - Run the code against the official input with `pnpm day 00`
 
-Note that day numbers should be zero-padded.
+You may find it useful to update the linter configuration. Personally, I find that the
+`lint/style/noNonNullAssertions` rule can be annoying when trying to solve some problems.
