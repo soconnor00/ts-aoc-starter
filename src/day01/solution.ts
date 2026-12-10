@@ -1,4 +1,9 @@
 
+/**
+ * Get a map of each number in the list and its frequency.
+ * @param input Puzzle input
+ * @returns Map of each number in list and its frequency
+ */
 const getFreqMap = (input: string) => {
   const idList = input.split('\n');
   const sortedIdList = idList.sort();
@@ -11,6 +16,11 @@ const getFreqMap = (input: string) => {
   return freqMap;
 }
 
+/**
+ * Get "top" (based on sort) 3 items in list multiplied together.
+ * @param sortedFreqMap Sorted map of numbers in their frequency
+ * @returns Top 3 numbers in list multiplied together
+ */
 const getSolution = (sortedFreqMap: Map<string, number>) => {
   const first3 = Array.from(sortedFreqMap).slice(0, 3).map((value) => +value[0]);
   return first3.reduce((acc, value) => acc * value, 1);
